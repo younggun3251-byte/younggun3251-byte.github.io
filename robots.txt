@@ -1,0 +1,6 @@
+# 청주 조은설비 안내 페이지 robots.txt
+
+User-agent: *
+Allow: /
+
+Sitemap: https://younggun3251-byte.github.io/sitemap.xml
